@@ -74,13 +74,17 @@ The dataset contains annual transaction volume, transaction value, and average t
 
 ### Data Access and Usage Restrictions
 
-The original dataset is publicly available for use with appropriate citation. Redistribution requires written permission from the dataset publisher.
+According to the data sharing policy documented in Table 1 of Wang and Chen's accompanying research paper (2026), redistribution is:
 
-To respect these restrictions, the original dataset is not included in this repository. Users must obtain the dataset directly from its publisher using the DOI link above.
+subject to written permission from the GCdataPR Editorial Office and the issuance of a Data redistribution license
 
-This repository contains original analytical code, derived summary results, visualizations, and written interpretations rather than the original dataset.
+The publisher permits free access and use with appropriate citation. Its policy also establishes restrictions on incorporating original data records into new datasets.
 
-The MIT License included in this repository applies to the original project code and does not override the dataset publisher's usage or redistribution restrictions.
+Full policy: https://doi.org/10.3974/dp.policy.2014.05
+
+To respect these restrictions, the original dataset has been removed from current repository tracking and is excluded using .gitignore. Users must obtain the dataset directly from its publisher.
+
+This project publishes analytical code, derived summary results, visualizations, and written interpretations. The MIT License applies to the original project code and does not override the dataset publisher's usage or redistribution restrictions.
 
 ## Methodology
 
